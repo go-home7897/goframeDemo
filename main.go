@@ -1,9 +1,10 @@
 package main
 
 import (
-	"github.com/gogf/gf/v2/os/gctx"
-
 	"demo/internal/cmd"
+	//_ "demo/internal/packed"
+	_ "github.com/gogf/gf/contrib/drivers/mysql/v2"
+	"github.com/gogf/gf/v2/os/gctx"
 )
 
 func main() {
