@@ -2,6 +2,7 @@ package v1
 
 import (
 	"demo/internal/model/entity"
+
 	"github.com/gogf/gf/v2/frame/g"
 )
 
@@ -14,10 +15,13 @@ type CreateRes struct {
 	Id int64 `json:"id"     dc:"user id"`
 }
 type DeleteReq struct {
-	g.Meta `path:"/user{id}" method:"delete" tags:"User" summary:"delete user"`
+	g.Meta `path:"/user/{id}" method:"delete" tags:"User" summary:"delete user"`
 	Id     int64 `v:"required"     dc:"user id"`
 }
-type DeleteRes struct{}
+type DeleteRes struct {
+	g.Meta `path:"/user{id}" method:"delete" tags:"User" summary:"delete user"`
+	Id     int64 `json:"id"     dc:"user id"`
+}
 type Status int
 
 const (
